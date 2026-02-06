@@ -24,7 +24,44 @@
   "layout": {
     "timeline": "智能决策时间机器",
     "negotiation": "智能协商",
-    "imagetocode": "图像转代码"
+    "imagetocode": "图像转代码",
+    "prd": "PRD 编辑器",
+    "requirement": "需求输入"
+  },
+  "requirement": {
+    "title": "需求输入与对话",
+    "subtitle": "与 AI 协作，将想法转化为产品需求",
+    "welcome": "开始您的产品之旅",
+    "welcomeDesc": "告诉我您的产品想法，我将帮您生成详细的需求文档",
+    "inputPlaceholder": "描述您的产品需求或功能想法...",
+    "send": "发送",
+    "analyzingRequirement": "正在分析需求...",
+    "clear": "清空对话",
+    "suggestions": {
+      "prd": "生成 PRD",
+      "prdDesc": "基于产品想法生成完整的 PRD 文档",
+      "prdPrompt": "帮我生成一个电商购物车功能的 PRD 文档",
+      "features": "功能分析",
+      "featuresDesc": "分析核心功能点和用户需求",
+      "featuresPrompt": "分析这个功能的核心需求和用户场景"
+    }
+  },
+  "prd": {
+    "title": "PRD 编辑器",
+    "subtitle": "实时编辑和预览产品需求文档",
+    "version": "版本",
+    "createNew": "新建 PRD",
+    "lastSaved": "最后保存",
+    "history": "版本历史",
+    "versionHistory": "版本历史",
+    "editMode": "编辑",
+    "previewMode": "预览",
+    "splitMode": "分屏",
+    "exportMarkdown": "Markdown",
+    "exportPDF": "PDF",
+    "exportWord": "Word",
+    "save": "保存",
+    "editorPlaceholder": "开始编写您的 PRD 文档..."
   },
   "timeline": {
     "title": "智能决策时间机器",

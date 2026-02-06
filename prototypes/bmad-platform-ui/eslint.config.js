@@ -23,7 +23,7 @@ export default defineConfig([
   {
     files: ['**/*.{js,cjs,mjs}'],
     languageOptions: {
-      sourceType: 'commonjs',
+      sourceType: 'module',
     },
   },
 ])

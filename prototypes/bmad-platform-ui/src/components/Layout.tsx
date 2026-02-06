@@ -1,12 +1,12 @@
 import React from 'react';
-import { Clock, MessageSquare, Code, Settings, Bell, User, FileText, Languages } from 'lucide-react';
+import { Clock, MessageSquare, Code, Settings, Bell, User, FileText, Languages, Sparkles } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { cn } from '../lib/utils';
 
 interface LayoutProps {
   children: React.ReactNode;
-  activeTab: string;
-  onTabChange: (tab: string) => void;
+  activeTab: 'requirement' | 'prd' | 'timeline' | 'negotiation' | 'img2code';
+  onTabChange: (tab: 'requirement' | 'prd' | 'timeline' | 'negotiation' | 'img2code') => void;
 }
 
 export function Layout({ children, activeTab, onTabChange }: LayoutProps) {
@@ -18,6 +18,10 @@ export function Layout({ children, activeTab, onTabChange }: LayoutProps) {
 
   const getTitle = () => {
     switch (activeTab) {
+      case 'requirement':
+        return t('requirement.title');
+      case 'prd':
+        return t('prd.title');
       case 'timeline':
         return t('timeline.title');
       case 'negotiation':
@@ -56,6 +60,18 @@ export function Layout({ children, activeTab, onTabChange }: LayoutProps) {
           <div>
             <h3 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">Workflows</h3>
             <nav className="space-y-1">
+              <NavItem 
+                icon={<Sparkles size={18} />} 
+                label={t('layout.requirement')}
+                active={activeTab === 'requirement'} 
+                onClick={() => onTabChange('requirement')} 
+              />
+              <NavItem 
+                icon={<FileText size={18} />} 
+                label={t('layout.prd')}
+                active={activeTab === 'prd'} 
+                onClick={() => onTabChange('prd')} 
+              />
               <NavItem 
                 icon={<Clock size={18} />} 
                 label={t('layout.timeline')}

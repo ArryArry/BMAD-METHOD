@@ -24,7 +24,44 @@
   "layout": {
     "timeline": "Decision Time Machine",
     "negotiation": "Smart Negotiation",
-    "imagetocode": "Image to Code"
+    "imagetocode": "Image to Code",
+    "prd": "PRD Editor",
+    "requirement": "Requirement Input"
+  },
+  "requirement": {
+    "title": "Requirement Input & Chat",
+    "subtitle": "Collaborate with AI to transform ideas into requirements",
+    "welcome": "Start Your Product Journey",
+    "welcomeDesc": "Tell me your product ideas, and I'll help you generate detailed requirements",
+    "inputPlaceholder": "Describe your product requirements or feature ideas...",
+    "send": "Send",
+    "analyzingRequirement": "Analyzing requirements...",
+    "clear": "Clear Chat",
+    "suggestions": {
+      "prd": "Generate PRD",
+      "prdDesc": "Generate complete PRD document based on product ideas",
+      "prdPrompt": "Help me generate a PRD document for an e-commerce shopping cart feature",
+      "features": "Feature Analysis",
+      "featuresDesc": "Analyze core features and user requirements",
+      "featuresPrompt": "Analyze the core requirements and user scenarios for this feature"
+    }
+  },
+  "prd": {
+    "title": "PRD Editor",
+    "subtitle": "Edit and preview product requirements in real-time",
+    "version": "Version",
+    "createNew": "Create New PRD",
+    "lastSaved": "Last saved",
+    "history": "Version History",
+    "versionHistory": "Version History",
+    "editMode": "Edit",
+    "previewMode": "Preview",
+    "splitMode": "Split",
+    "exportMarkdown": "Markdown",
+    "exportPDF": "PDF",
+    "exportWord": "Word",
+    "save": "Save",
+    "editorPlaceholder": "Start writing your PRD document..."
   },
   "timeline": {
     "title": "Smart Decision Time Machine",
