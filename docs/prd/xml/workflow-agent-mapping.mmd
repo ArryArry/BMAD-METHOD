@@ -1,0 +1,88 @@
+graph TD
+    %% Define Agents
+    subgraph Agents
+        Master[BMad Master]
+        Bond[Bond - Agent Architect]
+        Morgan[Morgan - Module Master]
+        Wendy[Wendy - Workflow Master]
+        Mary[Mary - Business Analyst]
+        Winston[Winston - System Architect]
+        Amelia[Amelia - Senior Dev]
+        John[John - Product Manager]
+        Barry[Barry - Quick Stack Dev]
+        Bob[Bob - Scrum Master]
+        Murat[Murat - Test Architect]
+        Paige[Paige - Tech Writer]
+        Sally[Sally - UX Designer]
+        Carson[Carson - Brainstorm Coach]
+        Quinn[Dr. Quinn - Problem Solver]
+        Maya[Maya - Design Coach]
+        Victor[Victor - Innovation Strat]
+        Caravaggio[Caravaggio - Visual Master]
+        Sophia[Sophia - Storyteller]
+    end
+
+    %% Define Workflows by Category
+    subgraph Core["Core & BMB"]
+        W_Party[party-mode] --> Master
+        W_Brain[brainstorming] --> Carson
+        W_Agent[agent] --> Bond
+        W_Module[module] --> Morgan
+        W_Workflow[workflow] --> Wendy
+    end
+
+    subgraph Analysis["Analysis & Planning"]
+        W_PB[create-product-brief] --> Mary
+        W_Res[research] --> Mary
+        W_UX[create-ux-design] --> Sally
+        W_PRD[prd] --> John
+        W_Ctx[generate-project-context] --> Winston
+        W_Ctx --> John
+        W_Doc[document-project] --> Paige
+    end
+
+    subgraph Solutioning
+        W_Arch[create-architecture] --> Winston
+        W_Epic[create-epics-and-stories] --> Bob
+        W_Ready[check-implementation-readiness] --> Bob
+        W_Ready --> Winston
+    end
+
+    subgraph Implementation
+        W_Plan[sprint-planning] --> Bob
+        W_Status[sprint-status] --> Bob
+        W_CStory[create-story] --> Bob
+        W_DStory[dev-story] --> Amelia
+        W_Review[code-review] --> Amelia
+        W_Review --> Winston
+        W_Fix[correct-course] --> Bob
+        W_Retro[retrospective] --> Bob
+        W_QDev[quick-dev] --> Barry
+        W_QSpec[quick-spec] --> Barry
+    end
+
+    subgraph QA["Test Architecture"]
+        W_Test[testarch-* workflows] --> Murat
+    end
+
+    subgraph Diagrams["Excalidraw Diagrams"]
+        W_Diag[create-diagram] --> Winston
+        W_Flow[create-flowchart] --> Winston
+        W_Flow --> John
+        W_Data[create-dataflow] --> Winston
+        W_Wire[create-wireframe] --> Sally
+    end
+
+    subgraph CIS["Creative & Innovation"]
+        W_DT[design-thinking] --> Maya
+        W_Inn[innovation-strategy] --> Victor
+        W_Prob[problem-solving] --> Quinn
+        W_Story[storytelling] --> Sophia
+    end
+
+    %% Styling
+    classDef agent fill:#e3f2fd,stroke:#1565c0,stroke-width:2px;
+    classDef workflow fill:#fff3e0,stroke:#e65100,stroke-width:1px;
+    
+    class Master,Bond,Morgan,Wendy,Mary,Winston,Amelia,John,Barry,Bob,Murat,Paige,Sally,Carson,Quinn,Maya,Victor,Caravaggio,Sophia agent;
+    class W_Party,W_Brain,W_Agent,W_Module,W_Workflow,W_PB,W_Res,W_UX,W_PRD,W_Ctx,W_Doc,W_Arch,W_Epic,W_Ready,W_Plan,W_Status,W_CStory,W_DStory,W_Review,W_Fix,W_Retro,W_QDev,W_QSpec,W_Test,W_Diag,W_Flow,W_Data,W_Wire,W_DT,W_Inn,W_Prob,W_Story workflow;

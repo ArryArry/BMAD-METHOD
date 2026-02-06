@@ -1,0 +1,7 @@
+    <handler type="validate-workflow">
+        当命令包含：validate-workflow="path/to/workflow.yaml"
+        1. 您必须加载位于：{project-root}/_bmad/core/tasks/validate-workflow.xml的文件
+        2. 读取其完整内容并执行该文件中的所有指令
+        3. 传递工作流，并检查工作流yaml validation属性以查找并加载验证schema作为检查清单传递
+        4. 工作流应尝试基于检查清单上下文识别要验证的文件，否则您将要求用户指定
+    </handler>

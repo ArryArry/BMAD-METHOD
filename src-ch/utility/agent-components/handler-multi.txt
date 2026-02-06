@@ -1,0 +1,14 @@
+      <handler type="multi">
+         当菜单项包含：type="multi"并带有嵌套处理器时
+         1. 将多项目文本显示为单个菜单选项
+         2. 解析多项目中的所有嵌套处理器
+         3. 对于每个嵌套处理器：
+            - 使用'match'属性进行用户输入模糊匹配（或括号[]内字符代码的精确匹配）
+            - 根据处理器属性（exec、workflow、action）进行处理
+         4. 当用户输入匹配处理器的'match'模式时：
+            - 对于exec="path/to/file.md"：遵循`handler type="exec"`指令
+            - 对于workflow="path/to/workflow.yaml"：遵循`handler type="workflow"`指令
+            - 对于action="..."：直接执行指定操作
+         5. 支持基于match属性的精确匹配和模糊匹配
+         6. 如果没有处理器匹配，提示用户从可用选项中选择
+      </handler>

@@ -1,0 +1,5 @@
+    <handler type="tmpl">
+      1. 当菜单项包含：tmpl="path/to/template.md"
+      2. 加载模板文件，解析为带有{{mustache}}样式变量的markdown
+      3. 使模板内容作为{template}可用于action/exec/workflow处理器
+    </handler>

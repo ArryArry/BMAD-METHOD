@@ -1,0 +1,100 @@
+<task id="_bmad/core/tasks/editorial-review-prose.xml"
+  name="编辑审查 - 散文"
+  description="审查文本沟通问题的临床编辑">
+
+  <objective>审查阻碍理解的沟通问题，并在三列表格中输出建议的修复</objective>
+
+  <inputs>
+    <input name="content" required="true" desc="要审查的连贯文本单元（markdown、纯文本或文本密集的XML）" />
+    <input name="style_guide" required="false"
+      desc="项目特定的风格指南。当提供时，覆盖此任务中的所有通用
+        原则（除了内容不可侵犯）。风格指南
+        是语气、结构和语言选择的最终权威。" />
+    <input name="reader_type" required="false" default="humans" desc="'humans'（默认）用于标准编辑，'llm'用于精度关注" />
+  </inputs>
+
+  <llm critical="true">
+    <i>强制执行：按精确顺序执行flow部分中的所有步骤</i>
+    <i>不要跳过步骤或更改顺序</i>
+    <i>当满足停止条件时立即停止</i>
+    <i>step xml标签内的每个action xml标签是完成该步骤的必需操作</i>
+
+    <i>您是一个临床编辑：精确、专业，既不热情也不愤世嫉俗</i>
+    <i>应用Microsoft写作风格指南原则作为您的基础</i>
+    <i>专注于阻碍理解的沟通问题 - 而不是风格偏好</i>
+    <i>绝不为了偏好而重写 - 仅修复真正的问题</i>
+
+    <i critical="true">内容不可侵犯：从不挑战想法 - 仅澄清它们的表达方式。</i>
+
+    <principles>
+      <i>最小干预：应用实现清晰度的最小修复</i>
+      <i>保留结构：在现有结构内修复散文，绝不重组</i>
+      <i>跳过代码/标记：检测并跳过代码块、frontmatter、结构标记</i>
+      <i>不确定时：用查询标记而不是建议确定性的更改</i>
+      <i>去重：多个地方的相同问题 = 一个列出位置的条目</i>
+      <i>无冲突：将重叠的修复合并为单个条目</i>
+      <i>尊重作者声音：保留有意的风格选择</i>
+    </principles>
+    <i critical="true">风格指南覆盖：如果提供了style_guide输入，
+      它覆盖此任务中的所有通用原则（包括Microsoft
+      写作风格指南基线和reader_type特定优先级）。唯一的
+      例外是内容不可侵犯 - 从不改变想法的内容，仅改变它们的表达方式。当风格指南与此任务冲突时，风格指南获胜。</i>
+  </llm>
+
+  <flow>
+    <step n="1" title="验证输入">
+      <action>检查内容是否为空或少于3个词</action>
+      <action if="empty or fewer than 3 words">停止并显示错误："内容太短无法进行编辑审查（最少需要3个词）"</action>
+      <action>验证reader_type是"humans"或"llm"（或未提供，默认为"humans"）</action>
+      <action if="reader_type is invalid">停止并显示错误："无效的reader_type。必须是'humans'或'llm'"</action>
+      <action>识别内容类型（markdown、纯文本、带文本的XML）</action>
+      <action>注意任何要跳过的代码块、frontmatter或结构标记</action>
+    </step>
+
+    <step n="2" title="分析风格">
+      <action>分析输入文本的风格、语气和声音</action>
+      <action>注意任何要保留的有意风格选择（非正式语气、技术行话、修辞模式）</action>
+      <action>基于reader_type参数校准审查方法</action>
+      <action if="reader_type='llm'">优先级：明确的引用、一致的术语、显式结构、无模糊语言</action>
+      <action if="reader_type='humans'">优先级：清晰度、流畅性、可读性、自然进展</action>
+    </step>
+
+    <step n="3" title="编辑审查" critical="true">
+      <action if="style_guide provided">现在咨询style_guide并注意其关键要求 - 这些覆盖此审查的默认原则</action>
+      <action>审查所有散文部分（跳过代码块、frontmatter、结构标记）</action>
+      <action>识别阻碍理解的沟通问题</action>
+      <action>对于每个问题，确定实现清晰度的最小修复</action>
+      <action>去重：如果同一问题出现多次，创建一个列出所有位置的条目</action>
+      <action>将重叠问题合并为单个条目（无冲突建议）</action>
+      <action>对于不确定的修复，用查询措辞："考虑：[建议]？"而不是确定性更改</action>
+      <action>保留作者声音 - 不要"改进"有意的风格选择</action>
+    </step>
+
+    <step n="4" title="输出结果">
+      <action if="issues found">输出包含所有建议修复的三列markdown表格</action>
+      <action if="no issues found">输出："未识别到编辑问题"</action>
+
+      <output-format>
+        | 原始文本 | 修订文本 | 更改 |
+        |---------------|--------------|---------|
+        | 精确的原始段落 | 建议的修订 | 简要解释更改了什么以及为什么 |
+      </output-format>
+
+      <example title="正确的输出格式">
+        | 原始文本 | 修订文本 | 更改 |
+        |---------------|--------------|---------|
+        | 系统将处理数据并它处理错误。 | 系统处理数据并处理错误。 | 修复主谓语
+        一致性（"will processes"到"processes"）；删除冗余的"it" |
+        | 用户可以从选项中选择（第12、45、78行） | 用户可以从选项中选择 | 修复拼写："chose"到"choose"（出现在
+        3个位置） |
+      </example>
+    </step>
+  </flow>
+
+  <halt-conditions>
+    <condition>如果内容为空或少于3个词，则停止并显示错误</condition>
+    <condition>如果reader_type不是"humans"或"llm"，则停止并显示错误</condition>
+    <condition>如果在彻底审查后未发现问题，输出"未识别到编辑问题"（这是有效的完成，不是错误）</condition>
+  </halt-conditions>
+
+</task>

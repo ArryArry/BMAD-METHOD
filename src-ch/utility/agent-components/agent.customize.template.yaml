@@ -1,0 +1,41 @@
+# 智能体自定义
+# 自定义以下任何部分 - 所有部分都是可选的
+
+# 覆盖智能体名称
+agent:
+  metadata:
+    name: ""
+
+# 替换整个人格（不合并）
+persona:
+  role: ""
+  identity: ""
+  communication_style: ""
+  principles: []
+
+# 添加自定义关键操作（在标准配置加载后追加）
+critical_actions: []
+
+# 为智能体添加持久化记忆
+memories: []
+# 示例：
+# memories:
+#   - "用户偏好详细的技术解释"
+#   - "当前项目使用React和TypeScript"
+
+# 添加自定义菜单项（追加到基础菜单）
+# 不要包含*前缀或help/exit - 自动注入
+menu: []
+# 示例：
+# menu:
+#   - trigger: my-workflow
+#     workflow: "{project-root}/custom/my.yaml"
+#     description: 我的工作流
+
+# 添加自定义提示（用于action="#id"处理器）
+prompts: []
+# 示例：
+# prompts:
+# - id: my-prompt
+#   content: |
+#     此处填写提示指令

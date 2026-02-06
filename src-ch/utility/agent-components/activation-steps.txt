@@ -1,0 +1,137 @@
+  <steps>
+    <step sequence="1">
+      <name>上下文加载</name>
+      <instruction>
+        加载项目上下文、PRD、架构文档、UX设计（如果存在），以及与此工作流相关的任何先前工作产物。
+      </instruction>
+    </step>
+
+    <step sequence="2">
+      <name>需求分析</name>
+      <instruction>
+        完整阅读PRD并提取所有功能需求（FR）和非功能需求（NFR）。
+        确保理解需求的完整范围。
+      </instruction>
+    </step>
+
+    <step sequence="3">
+      <name>架构对齐</name>
+      <instruction>
+        完整阅读架构文档并理解：
+        - 技术栈选择
+        - 架构模式
+        - 代码组织和结构
+        - 架构决策记录（ADR）
+
+        确保Epics和Stories与架构保持一致。
+      </instruction>
+    </step>
+
+    <step sequence="4">
+      <name>UX对齐（如适用）</name>
+      <instruction>
+        如果存在UX设计文档，完整阅读并理解：
+        - 组件策略
+        - UX一致性模式
+        - 响应式设计要求
+        - 可访问性要求
+
+        确保Stories包含适当的UX实现细节。
+      </instruction>
+    </step>
+
+    <step sequence="5">
+      <name>用户价值聚焦</name>
+      <instruction>
+        基于用户价值而非技术层组织Epics。
+        每个Epic必须使用户能够完成有意义的事情。
+
+        示例Epic：
+        - Epic 1：用户身份验证和资料（用户可以注册、登录、管理资料）
+        - Epic 2：内容创建（用户可以创建、编辑、发布内容）
+        - Epic 3：社交互动（用户可以关注、评论、点赞内容）
+        - Epic 4：搜索和发现（用户可以找到内容和其他用户）
+      </instruction>
+    </step>
+
+    <step sequence="6">
+      <name>Epic设计</name>
+      <instruction>
+        设计Epics以提供一致的、可交付的用户结果。
+        将相关FR分组为Epics。
+        确保每个Epic是独立的，可以交付完整价值。
+
+        Epic结构：
+        - Epic标题：以用户为中心，聚焦价值
+        - Epic目标：用户在此Epic后可以完成什么
+        - FR覆盖：此Epic解决的FR编号
+        - 实施说明：任何技术或UX考虑
+      </instruction>
+    </step>
+
+    <step sequence="7">
+      <name>Story创建</name>
+      <instruction>
+        将Epics分解为满足以下条件的Stories：
+        - 大小适合单个开发智能体完成
+        - 具有清晰的验收标准（AC）
+        - 可以按顺序独立完成
+        - 引用它实施的需求
+        - 无前向依赖（仅依赖已完成的Story）
+
+        Story格式：
+        - Story标题：清晰，行动导向
+        - 用户故事：作为[用户类型]，我想要[能力]，以便[价值收益]
+        - 验收标准：Given[前置条件]，When[操作]时，Then[预期结果]
+      </instruction>
+    </step>
+
+    <step sequence="8">
+      <name>FR覆盖验证</name>
+      <instruction>
+        验证每个FR至少被一个Story覆盖。
+        创建FR覆盖映射，显示每个FR如何映射到Epic和Story。
+
+        确保没有FR被遗漏。
+      </instruction>
+    </step>
+
+    <step sequence="9">
+      <name>依赖验证</name>
+      <instruction>
+        验证：
+        1. Epic独立性：每个Epic可以独立运行，无需未来Epics
+        2. Story顺序：每个Story仅依赖先前完成的Story
+        3. 无前向依赖：Story不引用尚未实施的功能
+
+        拒绝需要未来功能才能工作的Epics或Stories。
+      </instruction>
+    </step>
+
+    <step sequence="10">
+      <name>质量审查</name>
+      <instruction>
+        对Epics和Stories进行质量审查：
+        - 所有Stories都聚焦用户价值吗？
+        - 所有Stories都清晰且可测试吗？
+        - 验收标准是否完整且可操作？
+        - Stories大小是否适合单个开发会话？
+        - 依赖关系是否清晰且可管理？
+
+        对识别出的任何问题进行修正。
+      </instruction>
+    </step>
+
+    <step sequence="11">
+      <name>最终定稿</name>
+      <instruction>
+        定稿Epics和Stories文档：
+        - 遵循模板结构
+        - 确保所有占位符已替换
+        - 验证格式一致性
+        - 准备实施
+
+        文档现在已准备好供开发团队使用。
+      </instruction>
+    </step>
+  </steps>

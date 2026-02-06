@@ -1,0 +1,12 @@
+# <!-- Powered by BMAD-CORE™ -->
+bundle:
+  name: 团队规划和架构
+  icon: 🚀
+  description: 能够进行项目分析、设计和架构的团队
+agents:
+  - analyst
+  - architect
+  - pm
+  - sm
+  - ux-designer
+party: "./default-party.csv"

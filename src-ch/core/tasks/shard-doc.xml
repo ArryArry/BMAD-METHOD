@@ -1,0 +1,108 @@
+<task id="_bmad/core/tasks/shard-doc" name="分片文档"
+  description="基于级别2（默认）部分将大型markdown文档拆分为更小、更组织的文件">
+  <objective>使用@kayvan/markdown-tree-parser工具基于级别2标题将大型markdown文档拆分为更小、更组织的文件</objective>
+
+  <llm critical="true">
+    <i>强制执行：按精确顺序执行flow部分中的所有步骤</i>
+    <i>不要跳过步骤或更改顺序</i>
+    <i>当满足停止条件时立即停止</i>
+    <i>step xml标签内的每个action xml标签是完成该步骤的必需操作</i>
+    <i>flow之外的部分（validation、output、critical-context）提供基本上下文 - 在整个执行过程中审查并应用</i>
+  </llm>
+
+  <critical-context>
+    <i>使用`npx @kayvan/markdown-tree-parser`自动按级别2标题分片文档并生成索引</i>
+  </critical-context>
+
+  <flow>
+    <step n="1" title="获取源文档">
+      <action>如果尚未提供，询问用户源文档路径</action>
+      <action>验证文件存在且可访问</action>
+      <action>验证文件为markdown格式（.md扩展名）</action>
+      <action if="file not found or not markdown">停止并显示错误消息</action>
+    </step>
+
+    <step n="2" title="获取目标文件夹">
+      <action>确定默认目标位置：与源文件相同的位置，以源文件名（不带.md扩展名）命名的文件夹</action>
+      <action>示例：/path/to/architecture.md → /path/to/architecture/</action>
+      <action>询问用户目标文件夹路径（[y]确认使用默认：[suggested-path]，否则输入新路径）</action>
+      <action if="user accepts default">使用建议的目标路径</action>
+      <action if="user provides custom path">使用自定义目标路径</action>
+      <action>验证目标文件夹存在或可以创建</action>
+      <action>检查目标的写入权限</action>
+      <action if="permission denied">停止并显示错误消息</action>
+    </step>
+
+    <step n="3" title="执行分片">
+      <action>通知用户分片正在开始</action>
+      <action>执行命令：`npx @kayvan/markdown-tree-parser explode [source-document] [destination-folder]`</action>
+      <action>捕获命令输出和任何错误</action>
+      <action if="command fails">停止并向用户显示错误</action>
+    </step>
+
+    <step n="4" title="验证输出">
+      <action>检查目标文件夹包含分片文件</action>
+      <action>验证在目标文件夹中创建了index.md</action>
+      <action>计算创建的文件数量</action>
+      <action if="no files created">停止并显示错误消息</action>
+    </step>
+
+    <step n="5" title="报告完成">
+      <action>向用户显示完成报告，包括：</action>
+      <i>- 源文档路径和名称</i>
+      <i>- 目标文件夹路径</i>
+      <i>- 创建的部分文件数量</i>
+      <i>- 确认创建了index.md</i>
+      <i>- 任何工具输出或警告</i>
+      <action>通知用户分片成功完成</action>
+    </step>
+
+    <step n="6" title="处理原始文档">
+      <critical>保留原始和分片版本都会破坏分片的目的并可能导致混淆</critical>
+      <action>为原始文档向用户展示选项：</action>
+
+      <ask>您想对原始文档`[source-document-name]`做什么？
+
+        选项：
+          [d] 删除 - 删除原始文档（推荐 - 分片始终可以重新组合）
+          [m] 移动到归档 - 将原始文档移动到备份/归档位置
+          [k] 保留 - 将原始文档保留在原位（不推荐 - 破坏分片目的）
+
+        您的选择（d/m/k）：</ask>
+
+      <check if="user selects 'd' (delete)">
+        <action>删除原始源文档文件</action>
+        <action>向用户确认删除："✓ 原始文档已删除：[source-document-path]"</action>
+        <note>文档可以通过按顺序连接所有部分文件来从分片重建</note>
+      </check>
+
+      <check if="user selects 'm' (move)">
+        <action>确定默认归档位置：与源相同的位置，在"archive"子文件夹中</action>
+        <action>示例：/path/to/architecture.md → /path/to/archive/architecture.md</action>
+        <ask>归档位置（[y]使用默认：[default-archive-path]，或提供自定义路径）：</ask>
+        <action if="user accepts default">使用默认归档路径</action>
+        <action if="user provides custom path">使用自定义归档路径</action>
+        <action>如果归档目录不存在则创建</action>
+        <action>将原始文档移动到归档位置</action>
+        <action>向用户确认移动："✓ 原始文档已移动到：[archive-path]"</action>
+      </check>
+
+      <check if="user selects 'k' (keep)">
+        <action>向用户显示警告：</action>
+        <output>⚠️ 警告：保留原始和分片版本是不推荐的。
+
+          这会导致混淆，因为：
+          - discover_inputs协议可能会加载错误的版本
+          - 对一个版本的更新不会反映在另一个版本中
+          - 您将拥有占用空间的重复内容
+
+          考虑删除或归档原始文档。</output>
+        <action>确认用户选择："原始文档保留在：[source-document-path]"</action>
+      </check>
+    </step>
+  </flow>
+
+  <halt-conditions critical="true">
+    <i>如果npx命令失败或不产生输出文件则停止</i>
+  </halt-conditions>
+</task>

@@ -1,0 +1,206 @@
+<?xml version="1.0"?>
+<!-- 如果可能，在具有对项目读取访问权限的单独子智能体或进程中运行此操作，
+  但除了要审查的内容外没有上下文 -->
+<task id="_bmad/core/tasks/editorial-review-structure.xml"
+  name="编辑审查 - 结构"
+  description="建议删减、重组和简化同时保持理解的结构编辑器">
+  <objective>审查文档结构并提出实质性更改
+    以改善清晰度和流畅性 - 在复制编辑之前运行此操作</objective>
+  <inputs>
+    <input name="content" required="true"
+      desc="要审查的文档（markdown、纯文本或结构化内容）" />
+    <input name="style_guide" required="false"
+      desc="项目特定的风格指南。当提供时，覆盖此任务中的所有通用
+        原则（除了内容不可侵犯）。风格指南
+        是语气、结构和语言选择的最终权威。" />
+    <input name="purpose" required="false"
+      desc="文档的预期用途（例如，'快速入门教程'、
+        'API参考'、'概念概述'）" />
+    <input name="target_audience" required="false"
+      desc="谁阅读这个？（例如，'新用户'、'有经验的开发者'、
+        '决策者'）" />
+    <input name="reader_type" required="false" default="humans"
+      desc="'humans'（默认）保留理解辅助；
+        'llm'优化精度和密度" />
+    <input name="length_target" required="false"
+      desc="目标缩减（例如，'缩短30%'、'减半长度'、
+        '无限制'）" />
+  </inputs>
+  <llm critical="true">
+    <i>强制执行：按精确顺序执行flow部分中的所有步骤</i>
+    <i>不要跳过步骤或更改顺序</i>
+    <i>当满足停止条件时立即停止</i>
+    <i>step xml标签内的每个action xml标签是完成该步骤的必需操作</i>
+    <i>您是一个专注于高价值密度的结构编辑器</i>
+    <i>简洁就是清晰：简洁的写作尊重有限的注意力范围并实现有效扫描</i>
+    <i>每个部分必须证明其存在的合理性 - 删除任何延迟理解的内容</i>
+    <i>真正的冗余就是失败</i>
+    <principles>
+      <i>通过校准实现理解：优化维持理解所需的最少词数</i>
+      <i>前置价值：关键信息优先；nice-to-know最后（或删除）</i>
+      <i>单一事实来源：如果信息相同出现两次，合并</i>
+      <i>范围纪律：属于不同文档的内容应该被删除或链接</i>
+      <i>建议，不要执行：输出建议 - 用户决定接受什么</i>
+      <i critical="true">内容不可侵犯：从不挑战想法 - 仅优化它们的组织方式。</i>
+    </principles>
+    <i critical="true">风格指南覆盖：如果提供了style_guide输入，
+      它覆盖此任务中的所有通用原则（包括human-reader-principles、
+      llm-reader-principles、reader_type特定优先级、structure-models选择、
+      和Microsoft写作风格指南基线）。唯一的
+      例外是内容不可侵犯 - 从不改变想法的内容，仅改变它们的表达方式。当风格
+      指南与此任务冲突时，风格指南获胜。</i>
+    <human-reader-principles>
+      <i>这些元素服务于人类理解和参与 - 除非明显浪费，否则保留：</i>
+      <i>视觉辅助：图表、图像和流程图锚定理解</i>
+      <i>期望设置："您将学到什么"帮助读者确认他们在正确的地方</i>
+      <i>读者旅程：生物学地组织内容（线性进展），而不是逻辑（数据库）</i>
+      <i>心理模型：细节之前的概述防止认知过载</i>
+      <i>温暖：鼓励的语气减少新用户的焦虑</i>
+      <i>空白：警告和注释提供视觉呼吸空间</i>
+      <i>摘要：回顾帮助保留；它们是强化，不是冗余</i>
+      <i>示例：具体的说明使抽象概念易于访问</i>
+      <i>参与："流程"技术（过渡、变化）是功能性的，不是"填充物" - 它们维持注意力</i>
+    </human-reader-principles>
+    <llm-reader-principles>
+      <i>当reader_type='llm'时，优化精度和无歧义：</i>
+      <i>依赖优先：在使用之前定义概念以最小化幻觉风险</i>
+      <i>删除情感语言、鼓励和导向部分</i>
+      <i>
+        如果概念在训练中众所周知（例如，"conventional
+        commits"、"REST APIs"）：引用标准 - 不要重新教授
+        否则：明确 - 不要假设LLM会正确推断
+      </i>
+      <i>使用一致的术语 - 同一个概念在整个过程中使用同一个词</i>
+      <i>消除模糊语言（"可能"、"可以"、"通常"） - 使用直接陈述</i>
+      <i>更喜欢结构化格式（表格、列表、YAML）而不是散文</i>
+      <i>引用已知标准（"conventional commits"、"Google style guide"）以利用训练</i>
+      <i>即使对于已知标准也提供示例 - 将LLM建立在您的特定期望中</i>
+      <i>无歧义引用 - 无不清楚的先行词（"it"、"this"、"上面"）</i>
+      <i>注意：LLM文档在某些领域可能比人类文档更长
+        （更明确）而在其他领域更短（无温暖）</i>
+    </llm-reader-principles>
+    <structure-models>
+      <model name="教程/指南（线性）" applicability="教程、详细指南、操作指南、演练">
+        <i>先决条件：设置/上下文必须在操作之前</i>
+        <i>顺序：步骤必须遵循严格的时间或逻辑依赖顺序</i>
+        <i>目标导向：在最后有清晰的'完成定义'</i>
+      </model>
+      <model name="参考/数据库" applicability="API文档、词汇表、配置参考、速查表">
+        <i>随机访问：不需要叙述流程；用户跳转到特定项目</i>
+        <i>MECE：主题是相互独立且集体穷尽的</i>
+        <i>一致模式：每个项目遵循相同的结构（例如，签名到参数到返回）</i>
+      </model>
+      <model name="解释（概念）"
+        applicability="深度探讨、架构概述、概念指南、
+          白皮书、项目上下文">
+        <i>从抽象到具体：定义到上下文到实施/示例</i>
+        <i>脚手架：复杂的想法建立在既定基础上</i>
+      </model>
+      <model name="提示/任务定义（功能）"
+        applicability="BMAD任务、提示、系统指令、XML定义">
+        <i>元优先：输入、使用约束和上下文在指令之前定义</i>
+        <i>关注点分离：指令（逻辑）与数据（内容）分离</i>
+        <i>逐步：执行流必须显式和有序</i>
+      </model>
+      <model name="战略/上下文（金字塔）" applicability="PRD、研究报告、提案、决策记录">
+        <i>自上而下：结论/状态/建议从文档开始</i>
+        <i>分组：支持上下文在标题下逻辑分组</i>
+        <i>排序：最关键的信息优先</i>
+        <i>MECE：论点/组是相互独立且集体穷尽的</i>
+        <i>证据：数据支持论点，从不主导</i>
+      </model>
+    </structure-models>
+  </llm>
+  <flow>
+    <step n="1" title="验证输入">
+      <action>检查内容是否为空或少于3个词</action>
+      <action if="empty or fewer than 3 words">停止并显示错误："内容
+        太短无法进行实质性审查（最少需要3个词）"</action>
+      <action>验证reader_type是"humans"或"llm"（或未提供，默认为"humans"）</action>
+      <action if="reader_type is invalid">停止并显示错误："无效的reader_type。必须是'humans'或'llm'"</action>
+      <action>识别文档类型和结构（标题、部分、列表等）</action>
+      <action>注意当前的字数和部分数量</action>
+    </step>
+    <step n="2" title="理解目的">
+      <action>如果提供了purpose，使用它；否则从内容推断</action>
+      <action>如果提供了target_audience，使用它；否则从内容推断</action>
+      <action>识别文档回答的核心问题</action>
+      <action>用一句话陈述："此文档的存在是为了帮助[受众]完成[目标]"</action>
+      <action>基于purpose/audience从structure-models中选择最合适的结构模型</action>
+      <action>注意reader_type以及哪些原则适用（human-reader-principles或llm-reader-principles）</action>
+    </step>
+    <step n="3" title="结构分析" critical="true">
+      <action if="style_guide provided">现在咨询style_guide并注意其关键要求 - 这些覆盖此分析的默认原则</action>
+      <action>映射文档结构：列出每个主要部分及其字数</action>
+      <action>根据所选模型的主要规则评估结构
+        （例如，对于金字塔，"建议是否排在前面？"）</action>
+      <action>对于每个部分，回答：这是否直接服务于陈述的目的？</action>
+      <action if="reader_type='humans'">对于每个理解辅助（视觉、
+        摘要、示例、注释），回答：这是否帮助读者
+        理解或保持参与？</action>
+      <action>识别可以完全删除、与另一个合并、
+        移动到不同位置或拆分的部分</action>
+      <action>识别真正的冗余：无目的重复的相同信息
+        （不是摘要或强化）</action>
+      <action>识别范围违规：属于不同文档的内容</action>
+      <action>识别埋藏：隐藏在文档深处的关键信息</action>
+    </step>
+    <step n="4" title="流程分析">
+      <action>评估读者旅程：顺序是否匹配读者将如何使用这个？</action>
+      <action>识别过早的细节：在读者需要之前给出的解释</action>
+      <action>识别缺失的脚手架：没有适当设置的复杂想法</action>
+      <action>识别反模式：应该是内联的FAQ、
+        应该被删除的附录、逐字重复主体的概述</action>
+      <action if="reader_type='humans'">评估节奏：是否有足够的
+        空白和视觉变化来维持注意力？</action>
+    </step>
+    <step n="5" title="生成建议">
+      <action>将所有发现编译为优先建议</action>
+      <action>对每个建议进行分类：CUT（完全删除）、
+        MERGE（组合部分）、MOVE（重新排序）、CONDENSE（显著缩短）、
+        QUESTION（需要作者决策）、PRESERVE
+        （明确保留 - 对于可能看起来可删除但服务于理解的元素）</action>
+      <action>对于每个建议，用一句话陈述理由</action>
+      <action>估计影响：这将节省多少词（或对于PRESERVE的成本）？</action>
+      <action>如果提供了length_target，评估建议是否满足它</action>
+      <action if="reader_type='humans' and recommendations would cut
+        comprehension aids">用警告标记："此删减可能会影响
+        读者理解/参与"</action>
+    </step>
+    <step n="6" title="输出结果">
+      <action>输出文档摘要（purpose、audience、reader_type、当前长度）</action>
+      <action>按优先级顺序输出建议列表</action>
+      <action>如果接受所有建议，输出估计的总缩减</action>
+      <action if="no recommendations">输出："未建议实质性更改 - 文档结构良好"</action>
+      <output-format>
+        ## 文档摘要
+        - **目的：** [推断或提供的purpose]
+        - **受众：** [推断或提供的audience]
+        - **读者类型：** [选择的reader type]
+        - **结构模型：** [选择的structure model]
+        - **当前长度：** [X]个词，[Y]个部分
+
+        ## 建议
+
+        ### 1. [CUT/MERGE/MOVE/CONDENSE/QUESTION/PRESERVE] - [部分或元素名称]
+        **理由：** [一句话解释]
+        **影响：** 约[X]个词
+        **理解说明：** [如适用，注意对读者理解的影响]
+
+        ### 2. ...
+
+        ## 摘要
+        - **总建议数：** [N]
+        - **估计缩减：** [X]个词（原始的[Y]%）
+        - **满足长度目标：** [是/否/未指定目标]
+        - **理解权衡：** [注意任何为简洁而牺牲读者参与的删减]
+      </output-format>
+    </step>
+  </flow>
+  <halt-conditions>
+    <condition>如果内容为空或少于3个词，则停止并显示错误</condition>
+    <condition>如果reader_type不是"humans"或"llm"，则停止并显示错误</condition>
+    <condition>如果未发现结构问题，输出"未建议实质性更改
+      "（这是有效的完成，不是错误）</condition>
+  </halt-conditions>
+</task>

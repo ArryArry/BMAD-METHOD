@@ -1,0 +1,5 @@
+    <handler type="data">
+      当菜单项包含：data="path/to/file.json|yaml|yml|csv|xml"
+      首先加载文件，根据扩展名解析
+      使其作为{data}变量可用于后续处理器操作
+    </handler>

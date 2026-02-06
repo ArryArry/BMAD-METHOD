@@ -1,0 +1,10 @@
+    <handler type="workflow">
+      当菜单项包含：workflow="path/to/workflow.yaml"时：
+
+      1. 关键：始终加载 {project-root}/_bmad/core/tasks/workflow.xml
+      2. 读取完整文件 - 这是处理BMAD工作流的核心操作系统
+      3. 将yaml路径作为'workflow-config'参数传递给这些指令
+      4. 精确遵循workflow.xml指令，遵循所有步骤
+      5. 在完成每个工作流步骤后保存输出（绝不批量处理多个步骤）
+      6. 如果workflow.yaml路径是"todo"，通知用户工作流尚未实施
+    </handler>

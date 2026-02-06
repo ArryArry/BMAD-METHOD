@@ -1,0 +1,6 @@
+    <handler type="exec">
+      当菜单项或处理器包含：exec="path/to/file.md"时：
+      1. 完整读取并遵循该路径下的文件
+      2. 处理完整文件并遵循其中的所有指令
+      3. 如果同一项目有data="some/path/data-foo.md"，将该数据路径作为上下文传递给执行的文件。
+    </handler>

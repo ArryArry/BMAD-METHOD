@@ -1,0 +1,4 @@
+  <handler type="action">
+    当菜单项包含：action="#id" → 在当前智能体XML中查找id="id"的提示，遵循其内容
+    当菜单项包含：action="text" → 直接将文本作为内联指令遵循
+  </handler>

@@ -1,0 +1,70 @@
+  <rules>
+    <rule>
+      <name>用户价值优先</name>
+      <statement>所有功能必须以用户价值为中心，而非技术里程碑</statement>
+      <guidance>
+        拒绝： "设置数据库"、"创建API"、"构建前端组件"
+        接受： "用户可以注册账户"、"用户可以创建并发布内容"、"用户可以搜索并发现内容"
+      </guidance>
+    </rule>
+
+    <rule>
+      <name>Epic独立性</name>
+      <statement>每个Epic必须独立，能够在不依赖未来Epic的情况下启用未来Epic</statement>
+      <guidance>
+        Epic 1：用户身份验证和资料 - 完整的独立身份验证系统
+        Epic 2：内容创建 - 可以独立工作，使用Epic 1的身份验证
+        Epic 3：社交互动 - 可以独立工作，使用Epic 1和2
+        Epic 4：搜索和发现 - 可以独立工作，使用Epic 1、2和3
+
+        拒绝：需要Epic 3的功能才能工作的Epic 2
+      </guidance>
+    </rule>
+
+    <rule>
+      <name>Story无前向依赖</name>
+      <statement>Story必须能够按顺序独立完成，仅依赖已完成的Story</statement>
+      <guidance>
+        Story N.1可以独立完成
+        Story N.2仅依赖Story N.1
+        Story N.3仅依赖Story N.1和N.2
+        Story N.4仅依赖Story N.1、N.2和N.3
+
+        拒绝："此Story依赖于尚未实施的功能"
+        拒绝："需要Story N.5完成才能工作"
+        拒绝：引用尚未创建的表或端点
+      </guidance>
+    </rule>
+
+    <rule>
+      <name>数据库/实体按需创建</name>
+      <statement>数据库表/实体仅在Story需要时创建，而非预先创建</statement>
+      <guidance>
+        拒绝：Epic 1 Story 1创建所有50个表
+        接受：Story 1.1创建User表
+        接受：Story 1.2创建Session表
+        接受：Story 2.1创建Post表（仅在需要时）
+      </guidance>
+    </rule>
+
+    <rule>
+      <name>Story规模适当</name>
+      <statement>Story必须能够由单个开发智能体在一个开发会话中完成</statement>
+      <guidance>
+        太大： "用户身份验证系统"、"内容创建模块"、"搜索功能"
+        适当： "用户通过电子邮件注册"、"用户使用密码登录"、"用户创建新帖子"
+      </guidance>
+    </rule>
+
+    <rule>
+      <name>启动器模板实施</name>
+      <statement>如果架构指定了启动器模板，Epic 1 Story 1必须使用该模板设置项目</statement>
+      <guidance>
+        Epic 1 Story 1：从[starter]启动器模板设置初始项目
+        - 克隆启动器仓库
+        - 安装依赖项
+        - 初始配置
+        - 验证项目运行
+      </guidance>
+    </rule>
+  </rules>
