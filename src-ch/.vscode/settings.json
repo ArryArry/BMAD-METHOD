@@ -1,0 +1,24 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "[yaml]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "yzhang.markdown-all-in-one"
+  },
+  "yaml.format.enable": true,
+  "yaml.schemas": {
+    "../src/tools/schema/agent.json": "**/*.agent.yaml"
+  },
+  "editor.rulers": [100],
+  "files.exclude": {
+    "**/.git": true
+  },
+  "files.readonlyInclude": {
+    "**/*.agent.yaml": true
+  }
+}
