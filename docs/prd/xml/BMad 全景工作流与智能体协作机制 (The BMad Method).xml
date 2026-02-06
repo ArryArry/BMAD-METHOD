@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="embed.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.3.6">
+  <diagram id="05dOQqMMN8szXbELUDye" name="第 1 页">
+    <mxGraphModel dx="996" dy="634" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="1654" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=28;fontStyle=1" value="BMad 全景工作流与智能体协作机制 (The BMad Method)" vertex="1">
+          <mxGeometry height="50" width="600" x="280" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="swimlane_user" parent="1" style="swimlane;html=1;startSize=30;horizontal=0;fillColor=#f5f5f5;fontStyle=1;fontSize=16;" value="用户 (User) / 触发器" vertex="1">
+          <mxGeometry height="180" width="1080" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="u1" parent="swimlane_user" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" value="输入指令:&#xa;@workflow-prd" vertex="1">
+          <mxGeometry height="60" width="130" x="60" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="u2" parent="swimlane_user" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" value="输入指令:&#xa;@workflow-architecture" vertex="1">
+          <mxGeometry height="60" width="150" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="u3" parent="swimlane_user" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1" value="人工评审 (Review)&#xa;批准/拒绝" vertex="1">
+          <mxGeometry height="60" width="140" x="140" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="u4" parent="swimlane_user" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;align=left;" value="输入指令:&#xa;@workflow-dev-story" vertex="1">
+          <mxGeometry height="60" width="150" x="620" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="swimlane_engine" parent="1" style="swimlane;html=1;startSize=30;horizontal=0;fillColor=#dae8fc;fontStyle=1;fontSize=16;" value="BMad 引擎与上下文 (Context)" vertex="1">
+          <mxGeometry height="200" width="1080" x="40" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" parent="swimlane_engine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;" value="加载上下文:&#xa;user_input + memory" vertex="1">
+          <mxGeometry height="50" width="140" x="60" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" parent="swimlane_engine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;" value="上下文传递:&#xa;prd.md -&gt; arch.md" vertex="1">
+          <mxGeometry height="50" width="140" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" parent="swimlane_engine" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1" value="状态读取:&#xa;sprint-status.yaml" vertex="1">
+          <mxGeometry height="80" width="110" x="640" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" parent="swimlane_engine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff;" value="上下文组装:&#xa;PRD + Arch + Current Story" vertex="1">
+          <mxGeometry height="40" width="150" x="620" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="swimlane_agents" parent="1" style="swimlane;html=1;startSize=30;horizontal=0;fillColor=#ffe6cc;fontStyle=1;fontSize=16;" value="智能体协作 (Agent Collaboration)" vertex="1">
+          <mxGeometry height="400" width="1080" x="40" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="swimlane_agents" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontStyle=1" value="PM Agent (产品经理)&#xa;职责: 需求分析, 定义 PRD" vertex="1">
+          <mxGeometry height="70" width="160" x="60" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="swimlane_agents" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontStyle=1" value="Architect Agent (架构师)&#xa;职责: 技术选型, 系统设计" vertex="1">
+          <mxGeometry height="70" width="160" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="swimlane_agents" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontStyle=1" value="Scrum Master Agent&#xa;职责: 拆解 Epic/Story, 估时" vertex="1">
+          <mxGeometry height="70" width="160" x="420" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" parent="swimlane_agents" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontStyle=1" value="Developer Agent (开发者)&#xa;职责: 编写代码, 单元测试" vertex="1">
+          <mxGeometry height="70" width="160" x="620" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tool1" parent="swimlane_agents" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" value="工具调用:&#xa;SearchCodebase / Read" vertex="1">
+          <mxGeometry height="30" width="120" x="640" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="a_tool2" parent="swimlane_agents" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" value="工具调用:&#xa;Write / SearchReplace" vertex="1">
+          <mxGeometry height="30" width="120" x="640" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" parent="swimlane_agents" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontStyle=1" value="Reviewer Agent (审查者)&#xa;职责: 代码审查, 质量把控" vertex="1">
+          <mxGeometry height="70" width="160" x="840" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="swimlane_artifacts" parent="1" style="swimlane;html=1;startSize=30;horizontal=0;fillColor=#d5e8d4;fontStyle=1;fontSize=16;" value="交付产物 (Artifacts)" vertex="1">
+          <mxGeometry height="160" width="1080" x="40" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" parent="swimlane_artifacts" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="prd.md&#xa;(产品需求文档)" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" parent="swimlane_artifacts" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="architecture.md&#xa;(架构设计文档)" vertex="1">
+          <mxGeometry height="60" width="120" x="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" parent="swimlane_artifacts" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="epics.md / stories.md&#xa;(待办事项列表)" vertex="1">
+          <mxGeometry height="60" width="120" x="440" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" parent="swimlane_artifacts" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Source Code&#xa;(源代码文件)" vertex="1">
+          <mxGeometry height="60" width="120" x="640" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" parent="swimlane_artifacts" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Test Reports&#xa;(测试报告)" vertex="1">
+          <mxGeometry height="60" width="120" x="860" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" edge="1" parent="1" source="u1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="e1" value="触发">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" edge="1" parent="1" source="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="a1" value="调度">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" edge="1" parent="1" source="a1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="f1" value="生成">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l4" edge="1" parent="1" source="f1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;" target="u3" value="人工评审">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="910" />
+              <mxPoint x="40" y="910" />
+              <mxPoint x="40" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l5" edge="1" parent="1" source="u3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="u2" value="批准后触发下一环节">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l6" edge="1" parent="1" source="f1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="e2" value="依赖">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="910" />
+              <mxPoint x="220" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l7" edge="1" parent="1" source="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="a2" value="调度">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l8" edge="1" parent="1" source="a2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="f2" value="生成">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l9" edge="1" parent="1" source="f2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="a3" value="流转到 Sprint 规划">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="910" />
+              <mxPoint x="380" y="555" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l10" edge="1" parent="1" source="a3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="f3" value="产出">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l11" edge="1" parent="1" source="f3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="e3" value="初始化状态">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="910" />
+              <mxPoint x="560" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l12" edge="1" parent="1" source="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="e4" value="读取">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l13" edge="1" parent="1" source="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="a4" value="驱动">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l14" edge="1" parent="1" source="a4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="a_tool1" value="包含">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l15" edge="1" parent="1" source="a4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="a_tool2" value="包含">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l16" edge="1" parent="1" source="a4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="f4" value="提交代码">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l17" edge="1" parent="1" source="f4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="a5" value="请求 Review">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="910" />
+              <mxPoint x="760" y="555" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l18" edge="1" parent="1" source="a5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="f5" value="生成报告">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l19" edge="1" parent="1" source="f5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" target="e3" value="更新状态 (Done)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

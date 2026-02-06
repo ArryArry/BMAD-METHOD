@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="embed.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="29.3.7">
+  <diagram id="2Qfxo5t9_LkAhZHw4VHH" name="第 1 页">
+    <mxGraphModel dx="922" dy="660" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1976D2;" value="BMad Master&#xa;核心任务执行者&#xa;知识守护者&#xa;工作流编排者" vertex="1">
+          <mxGeometry height="100" width="150" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor:#2196F3;" value="Bond&#xa;智能体架构专家&#xa;负责构建和验证智能体" vertex="1">
+          <mxGeometry height="100" width="150" x="200" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#2196F3;" value="Morgan&#xa;模块创建大师&#xa;负责系统级模块设计" vertex="1">
+          <mxGeometry height="100" width="150" x="360" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#2196F3;" value="Wendy&#xa;工作流构建大师&#xa;负责流程设计与优化" vertex="1">
+          <mxGeometry height="100" width="150" x="520" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor:#388E3C;" value="Mary&#xa;业务分析师&#xa;负责市场调研与需求挖掘" vertex="1">
+          <mxGeometry height="100" width="150" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor:#4CAF50;" value="Winston&#xa;系统架构师&#xa;负责技术决策与架构设计" vertex="1">
+          <mxGeometry height="100" width="150" x="200" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor:#4CAF50;" value="Amelia&#xa;高级开发工程师&#xa;负责代码实现与测试" vertex="1">
+          <mxGeometry height="100" width="150" x="360" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor:#4CAF50;" value="John&#xa;产品经理&#xa;负责 PRD 撰写与用户价值" vertex="1">
+          <mxGeometry height="100" width="150" x="520" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor:#4CAF50;" value="Barry&#xa;极速全栈开发&#xa;负责快速原型与实现" vertex="1">
+          <mxGeometry height="100" width="150" x="40" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor:#4CAF50;" value="Bob&#xa;Scrum Master&#xa;负责敏捷流程与 Story 准备" vertex="1">
+          <mxGeometry height="100" width="150" x="200" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor:#4CAF50;" value="Murat&#xa;测试架构师&#xa;负责质量保证与自动化测试" vertex="1">
+          <mxGeometry height="100" width="150" x="360" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor:#4CAF50;" value="Paige&#xa;技术文档专家&#xa;负责文档编写与知识库" vertex="1">
+          <mxGeometry height="100" width="150" x="520" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor:#4CAF50;" value="Sally&#xa;UX 设计师&#xa;负责用户体验与界面设计" vertex="1">
+          <mxGeometry height="100" width="150" x="40" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor:#F57C00;" value="Carson&#xa;头脑风暴教练&#xa;激发创意与想法" vertex="1">
+          <mxGeometry height="100" width="150" x="200" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor:#FF9800;" value="Dr. Quinn&#xa;创造性问题解决者&#xa;攻克复杂难题" vertex="1">
+          <mxGeometry height="100" width="150" x="360" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor:#FF9800;" value="Maya&#xa;设计思维教练&#xa;以用户为中心的创新" vertex="1">
+          <mxGeometry height="100" width="150" x="520" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor:#FF9800;" value="Victor&#xa;创新战略家&#xa;商业模式创新" vertex="1">
+          <mxGeometry height="100" width="150" x="40" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor:#FF9800;" value="Caravaggio&#xa;演示大师&#xa;视觉沟通与 Excalidraw 绘图" vertex="1">
+          <mxGeometry height="100" width="150" x="200" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor:#FF9800;" value="Sophia&#xa;故事讲述者&#xa;叙事策略与情感连接" vertex="1">
+          <mxGeometry height="100" width="150" x="360" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1976D2;strokeColor=#0D47A1;fontColor=#FFFFFF;fontStyle=1;" value="BMB 团队" vertex="1">
+          <mxGeometry height="25" width="630" x="40" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#388E3C;strokeColor:#1B5E20;fontColor=#FFFFFF;fontStyle=1;" value="BMM 团队" vertex="1">
+          <mxGeometry height="25" width="630" x="40" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F57C00;strokeColor:#E65100;fontColor=#FFFFFF;fontStyle=1;" value="CIS 团队" vertex="1">
+          <mxGeometry height="25" width="630" x="40" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#455A64;strokeColor=#263238;fontColor=#FFFFFF;fontStyle=1;" value="工作流映射 (Workflow Mapping)" vertex="1">
+          <mxGeometry height="25" width="630" x="40" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#9E9E9E;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;" value="2. 工作流映射 (Workflow Mapping)&#xa;&#xa;2.1 Core &amp; BMB&#xa;party-mode：多智能体群聊协作模式 → bmad-master (Orchestrator)&#xa;brainstorming：互动式头脑风暴会议 → brainstorming-coach&#xa;agent：智能体创建/编辑/验证 (三模态) → agent-builder&#xa;module：模块创建 (四模态) → module-builder&#xa;workflow：工作流创建/编辑/验证 → workflow-builder&#xa;&#xa;2.2 BMM - Analysis &amp; Planning&#xa;create-product-brief：创建产品简报 (Product Brief) → analyst&#xa;research：多领域深度调研 (Market/Tech/Domain) → analyst&#xa;create-ux-design：UX 设计与规划 → ux-designer&#xa;prd：PRD 文档创建/验证/编辑 → pm&#xa;generate-project-context：生成项目上下文规则 (project-context.md) → architect / pm&#xa;document-project：存量项目文档化 (Brownfield) → tech-writer&#xa;&#xa;2.3 BMM - Solutioning&#xa;create-architecture：架构决策与设计 → architect&#xa;create-epics-and-stories：史诗与用户故事拆解 → sm (Scrum Master)&#xa;check-implementation-readiness：实施前就绪性检查 (Adversarial Review) → sm / architect&#xa;&#xa;2.4 BMM - Implementation&#xa;sprint-planning：Sprint 规划与状态追踪 → sm&#xa;sprint-status：Sprint 状态更新与风险评估 → sm&#xa;create-story：创建下一个 User Story → sm&#xa;dev-story：执行 User Story (编码/测试) → dev&#xa;code-review：代码审查 (Adversarial Review) → dev / architect&#xa;correct-course：纠偏与变更管理 → sm&#xa;retrospective：迭代回顾 → sm&#xa;quick-dev：快速开发模式 (无繁琐流程) → quick-flow-solo-dev&#xa;quick-spec：快速技术规格生成 → quick-flow-solo-dev&#xa;&#xa;2.5 BMM - Test Architecture&#xa;testarch-framework：初始化测试框架 → tea&#xa;testarch-test-design：测试设计与计划 → tea&#xa;testarch-atdd：ATDD (验收测试驱动开发) → tea&#xa;testarch-automate：自动化测试生成 → tea&#xa;testarch-trace：需求-测试可追溯性矩阵 → tea&#xa;testarch-nfr：非功能性需求评估 → tea&#xa;testarch-ci：CI/CD 流水线搭建 → tea&#xa;testarch-test-review：测试代码审查 → tea&#xa;&#xa;2.6 BMM - Excalidraw Diagrams&#xa;create-diagram：系统架构图/ERD/UML → architect&#xa;create-flowchart：流程图 → architect / pm&#xa;create-dataflow：数据流图 (DFD) → architect&#xa;create-wireframe：线框图 → ux-designer&#xa;&#xa;2.7 CIS&#xa;design-thinking：设计思维流程 (Empathize-Test) → design-thinking-coach&#xa;innovation-strategy：创新战略与商业模式 → innovation-strategist&#xa;problem-solving：系统性问题解决 → creative-problem-solver&#xa;storytelling：叙事与故事创作 → storyteller" vertex="1">
+          <mxGeometry height="720" width="630" x="40" y="670" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

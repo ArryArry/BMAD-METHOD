@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="embed.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.3.7">
+  <diagram id="zVT05fU-yvyLgQXxFLuC" name="第 1 页">
+    <mxGraphModel dx="79826" dy="58084" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c-core" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;startSize=30;" value="基础核心 &amp; 构建者 (Core &amp; Builders)" vertex="1">
+          <mxGeometry height="900" width="240" x="470" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-party" parent="c-core" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" value="Party Mode&#xa;(群聊协作)" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-bs-core" parent="c-core" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;" value="Brainstorming&#xa;(头脑风暴)" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="sep-1" parent="c-core" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="200" x="20" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-agent" parent="c-core" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#fbc02d;" value="Agent Builder&#xa;(智能体构建)" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-module" parent="c-core" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#fbc02d;" value="Module Builder&#xa;(模块构建)" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-workflow" parent="c-core" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#fbc02d;" value="Workflow Builder&#xa;(工作流构建)" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="c-bmm" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;startSize=30;" value="BMM 研发生命周期 (Business Management)" vertex="1">
+          <mxGeometry height="900" width="560" x="750" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="g-analysis" connectable="0" parent="c-bmm" style="group" value="1. 分析 (Analysis)" vertex="1">
+          <mxGeometry height="100" width="520" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-res" parent="g-analysis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="Research&#xa;(调研)" vertex="1">
+          <mxGeometry height="50" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-brief" parent="g-analysis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="Product Brief&#xa;(产品简报)" vertex="1">
+          <mxGeometry height="50" width="140" x="180" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-doc" parent="g-analysis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;dashed=1" value="Document Project&#xa;(存量文档化)" vertex="1">
+          <mxGeometry height="50" width="140" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="g-plan" connectable="0" parent="c-bmm" style="group" value="2. 规划 (Planning)" vertex="1">
+          <mxGeometry height="100" width="520" x="20" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-prd" parent="g-plan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="PRD&#xa;(需求文档)" vertex="1">
+          <mxGeometry height="50" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-ux" parent="g-plan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="UX Design&#xa;(体验设计)" vertex="1">
+          <mxGeometry height="50" width="140" x="180" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-ctx" parent="g-plan" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="Project Context&#xa;(项目上下文)" vertex="1">
+          <mxGeometry height="50" width="140" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="g-sol" connectable="0" parent="c-bmm" style="group" value="3. 方案 (Solutioning)" vertex="1">
+          <mxGeometry height="100" width="520" x="20" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-arch" parent="g-sol" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="Architecture&#xa;(架构设计)" vertex="1">
+          <mxGeometry height="50" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-epic" parent="g-sol" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="Epics &amp; Stories&#xa;(任务拆解)" vertex="1">
+          <mxGeometry height="50" width="140" x="180" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-check" parent="g-sol" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="Readiness Check&#xa;(就绪检查)" vertex="1">
+          <mxGeometry height="50" width="140" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="g-imp" connectable="0" parent="c-bmm" style="group" value="4. 实施 (Implementation)" vertex="1">
+          <mxGeometry height="220" width="520" x="20" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-splan" parent="g-imp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="Sprint Planning" vertex="1">
+          <mxGeometry height="40" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-stat" parent="g-imp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="Sprint Status" vertex="1">
+          <mxGeometry height="40" width="140" x="180" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-cstory" parent="g-imp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="Create Story" vertex="1">
+          <mxGeometry height="40" width="140" x="350" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-dev" parent="g-imp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontStyle=1" value="Dev Story&#xa;(开发)" vertex="1">
+          <mxGeometry height="50" width="140" x="10" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-cr" parent="g-imp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;" value="Code Review&#xa;(审查)" vertex="1">
+          <mxGeometry height="50" width="140" x="180" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-retro" parent="g-imp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#1565c0;" value="Retrospective&#xa;(回顾)" vertex="1">
+          <mxGeometry height="50" width="140" x="350" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-fix" parent="g-imp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;" value="Correct Course&#xa;(纠偏)" vertex="1">
+          <mxGeometry height="40" width="140" x="180" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-qdev" parent="g-imp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#ef6c00;dashed=1" value="Quick Dev&#xa;(快速开发)" vertex="1">
+          <mxGeometry height="40" width="140" x="10" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-qspec" parent="g-imp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#ef6c00;dashed=1" value="Quick Spec&#xa;(快速规格)" vertex="1">
+          <mxGeometry height="40" width="140" x="350" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="g-qa" connectable="0" parent="c-bmm" style="group" value="5. 质量架构 (Test Architecture)" vertex="1">
+          <mxGeometry height="220" width="520" x="20" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-tf" parent="g-qa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;" value="Test Framework" vertex="1">
+          <mxGeometry height="40" width="110" x="10" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-td" parent="g-qa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;" value="Test Design" vertex="1">
+          <mxGeometry height="40" width="110" x="140" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-atdd" parent="g-qa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;" value="ATDD" vertex="1">
+          <mxGeometry height="40" width="110" x="270" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-auto" parent="g-qa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;" value="Automate" vertex="1">
+          <mxGeometry height="40" width="110" x="400" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-trace" parent="g-qa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;" value="Traceability" vertex="1">
+          <mxGeometry height="40" width="110" x="10" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-nfr" parent="g-qa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;" value="NFR Assess" vertex="1">
+          <mxGeometry height="40" width="110" x="140" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-ci" parent="g-qa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;" value="CI/CD" vertex="1">
+          <mxGeometry height="40" width="110" x="270" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-trev" parent="g-qa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;" value="Test Review" vertex="1">
+          <mxGeometry height="40" width="110" x="400" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="c-cis" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;startSize=30;" value="创意与辅助 (CIS &amp; Tools)" vertex="1">
+          <mxGeometry height="900" width="240" x="1350" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-dt" parent="c-cis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;" value="Design Thinking&#xa;(设计思维)" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-inno" parent="c-cis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;" value="Innovation&#xa;(创新战略)" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-ps" parent="c-cis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;" value="Problem Solving&#xa;(问题解决)" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-story" parent="c-cis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e5f5;strokeColor=#7b1fa2;" value="Storytelling&#xa;(故事叙述)" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="sep-2" parent="c-cis" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="200" x="20" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="wf-draw" parent="c-cis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1bee7;strokeColor=#4a148c;" value="Excalidraw Diagrams&#xa;(各类绘图 x4)" vertex="1">
+          <mxGeometry height="50" width="160" x="40" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="e-res-brief" edge="1" parent="1" source="wf-res" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="wf-brief" />
+        <mxCell id="e-brief-prd" edge="1" parent="1" source="wf-brief" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="wf-prd" />
+        <mxCell id="e-prd-arch" edge="1" parent="1" source="wf-prd" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="wf-arch" />
+        <mxCell id="e-prd-epic" edge="1" parent="1" source="wf-prd" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="wf-epic" />
+        <mxCell id="e-arch-epic" edge="1" parent="1" source="wf-arch" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="wf-epic" />
+        <mxCell id="e-epic-check" edge="1" parent="1" source="wf-epic" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="wf-check" />
+        <mxCell id="e-check-plan" edge="1" parent="1" source="wf-check" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="wf-splan" />
+        <mxCell id="e-plan-dev" edge="1" parent="1" source="wf-splan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="wf-dev" />
+        <mxCell id="e-dev-cr" edge="1" parent="1" source="wf-dev" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="wf-cr" />
+        <mxCell id="e-cr-retro" edge="1" parent="1" source="wf-cr" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" target="wf-retro" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
