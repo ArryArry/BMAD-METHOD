@@ -2,6 +2,24 @@
 
 本文件为 Claude Code (claude.ai/code) 提供在此代码库中工作的指导。
 
+## 项目结构说明
+
+本仓库包含**三个独立项目**，工作时需明确区分：
+
+| 项目 | 路径 | 用途 | 技术栈 |
+|------|------|------|--------|
+| **前端 UI** | `prototypes/bmad-platform-ui/` | BMad Platform 前端原型 | React, TypeScript, Vite, Tailwind |
+| **核心框架** | `src/` | BMad Method 框架源码（稳定版） | YAML, Node.js |
+| **中文变体** | `src-ch/` | 框架中文/修改版本 | YAML, Node.js |
+
+### 工作规则
+- 前端项目独立运行，命令需在 `prototypes/bmad-platform-ui/` 目录下执行
+- `src-ch/` 是 `src/` 的衍生版本，修改需同步
+- 详见 [.project-rules.md](.project-rules.md)
+
+### VSCode 工作区
+推荐使用多根工作区：[BMAD-METHOD.code-workspace](BMAD-METHOD.code-workspace)
+
 ## 常用开发命令
 
 ```bash
@@ -111,3 +129,13 @@ BMad Method 是一个**AI 驱动的敏捷开发框架**，围绕专业化 Agents
 - 用户技能水平影响 Agent 的沟通风格
 - 工作流变量通过 `:file:key` 语法支持嵌套 YAML 路径引用
 - 文档使用 Astro（Starlight 主题）在 `website/` 目录中构建
+
+### 前端项目命令
+
+```bash
+# 在 prototypes/bmad-platform-ui/ 目录下执行
+cd prototypes/bmad-platform-ui
+npm run dev          # 启动开发服务器
+npm run build        # 构建生产版本
+npm run lint         # ESLint 检查
+```

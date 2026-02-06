@@ -1,0 +1,44 @@
+{
+  "name": "BMAD-METHOD",
+  "description": "BMad Method 多项目工作区",
+  "folders": [
+    {
+      "name": "FRONTEND",
+      "path": "prototypes/bmad-platform-ui",
+      "isRoot": true
+    },
+    {
+      "name": "CORE-FRAMEWORK",
+      "path": "src",
+      "isRoot": true
+    },
+    {
+      "name": "SRC-CH",
+      "path": "src-ch",
+      "isRoot": true
+    }
+  ],
+  "settings": {
+    "search.exclude": {
+      "**/node_modules": true,
+      "**/bower_components": true,
+      "**/*.code-search": true,
+      "**/package-lock.json": true,
+      "**/dist": true,
+      "**/build": true
+    },
+    "files.watcherExclude": {
+      "**/node_modules/**": true,
+      "**/dist/**": true,
+      "**/build/**": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "dbaeumer.vscode-eslint",
+      "esbenp.prettier-vscode",
+      "GitHub.copilot",
+      "yzhang.markdown-all-in-one"
+    ]
+  }
+}
