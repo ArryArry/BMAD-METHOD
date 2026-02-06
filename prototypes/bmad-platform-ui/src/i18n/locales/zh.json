@@ -1,0 +1,140 @@
+{
+  "common": {
+    "projects": "项目",
+    "profile": "个人资料",
+    "settings": "设置",
+    "search": "搜索...",
+    "view": "查看",
+    "loading": "加载中...",
+    "cancel": "取消",
+    "confirm": "确认",
+    "save": "保存",
+    "browse": "浏览文件",
+    "paste": "从剪贴板粘贴",
+    "codeValidated": "代码已验证",
+    "typeScript": "TypeScript",
+    "tailwindCSS": "Tailwind CSS",
+    "ready": "就绪",
+    "active": "活跃",
+    "pending": "待处理",
+    "highRisk": "高风险",
+    "safe": "安全",
+    "balanced": "平衡"
+  },
+  "layout": {
+    "timeline": "智能决策时间机器",
+    "negotiation": "智能协商",
+    "imagetocode": "图像转代码"
+  },
+  "timeline": {
+    "title": "智能决策时间机器",
+    "subtitle": "追踪每个决策，理解需求演变",
+    "timeline": "时间线",
+    "snapshots": "快照",
+    "compare": "对比快照",
+    "restore": "恢复快照",
+    "event": "事件",
+    "time": "时间",
+    "actions": "操作",
+    "eventTypes": {
+      "normal": "正常",
+      "warning": "警告",
+      "success": "成功",
+      "optimization": "优化"
+    },
+    "events": {
+      "requirementSubmitted": "需求已提交",
+      "prdGenerated": "PRD 已生成",
+      "techReviewWarning": "技术评审警告",
+      "negotiationStarted": "协商已启动",
+      "decisionMade": "决策已做出",
+      "codeGenerated": "代码已生成",
+      "testsPassed": "测试通过"
+    },
+    "eventDesc": {
+      "requirementSubmitted": "产品经理提交了\"购物车优化\"需求。",
+      "prdGenerated": "AI 基于需求生成了 PRD v1.0。",
+      "techReviewWarning": "开发团队将\"实时同步\"标记为高风险。",
+      "negotiationStarted": "为\"实时同步\"启动了协商会话。",
+      "decisionMade": "达成一致采用\"事件驱动同步\"（成本+20%）。",
+      "codeGenerated": "前端和后端代码脚手架已完成。",
+      "testsPassed": "所有 15 个单元测试已通过。"
+    },
+    "projectName": "电商应用购物车优化",
+    "before": "变更前",
+    "after": "变更后",
+    "riskAnalysis": "风险分析",
+    "outcome": "结果",
+    "riskContent": "高服务器负载风险。需要 300% 的 QPS 提升。",
+    "outcomeContent": "优化成本（仅+20%）。系统稳定性得到保障。",
+    "syncTypeBefore": "实时库存同步",
+    "latencyBefore": "< 500ms 延迟",
+    "syncTypeAfter": "事件驱动同步",
+    "latencyAfter": "~2s 延迟（可接受）",
+    "selectNode": "选择时间线节点查看完整快照详情",
+    "viewSnapshot": "查看该时刻的 PRD、代码和聊天记录"
+  },
+  "negotiation": {
+    "title": "智能需求协商",
+    "subtitle": "AI 帮助产品经理和开发者高效达成共识",
+    "activeNegotiations": "活跃协商",
+    "newNegotiation": "新建协商",
+    "aiAnalysis": "AI 分析",
+    "options": "方案选项",
+    "recommended": "推荐",
+    "send": "发送",
+    "inputPlaceholder": "输入您的消息...",
+    "reject": "拒绝",
+    "acceptProposal": "接受方案",
+    "negotiationTitle": "实时库存同步",
+    "startedBy": "由 Alice (PM) 发起 • 2小时前",
+    "topics": {
+      "realtimeSync": "实时库存同步",
+      "darkMode": "深色模式支持"
+    },
+    "topicDesc": {
+      "realtimeSync": "开发人员提出了关于高 QPS 要求的性能问题。",
+      "darkMode": "设计团队需要更多时间来定义调色板。"
+    },
+    "messages": {
+      "pm": "我们需要实时库存同步，以防止闪购期间超卖。这对即将到来的活动至关重要。",
+      "dev": "实时同步会超出我们当前的数据库架构负载。它需要 300% 的容量增加。我们可以用 5 分钟延迟吗？",
+      "aiIntro": "我分析了技术影响和业务需求。以下是 3 个可行方案："
+    },
+    "options": {
+      "realtime": "实时（当前）",
+      "delay5min": "5分钟延迟",
+      "eventDriven": "事件驱动"
+    },
+    "costAnalysis": {
+      "plus300": "成本 +300%",
+      "plus0": "成本 +0%",
+      "plus20": "成本 +20%"
+    },
+    "userExp": {
+      "perfect": "用户体验：完美",
+      "good": "用户体验：良好"
+    },
+    "risk": {
+      "overselling": "风险：超卖"
+    }
+  },
+  "imagetocode": {
+    "title": "图像转代码",
+    "subtitle": "上传 UI 设计，生成生产级代码",
+    "upload": "上传图片",
+    "dragDrop": "拖拽 UI 设计图到此处，或点击浏览",
+    "analysis": "分析结果",
+    "codePreview": "代码预览",
+    "generate": "生成代码",
+    "download": "下载",
+    "components": "组件",
+    "responsive": "响应式布局",
+    "fonts": "自定义字体",
+    "componentsDetected": "识别到 12 个 UI 组件",
+    "layoutDetected": "检测到响应式布局（网格）",
+    "fontWarning": "自定义字体 \"Gilroy\" 可能需要导入",
+    "readyToGenerate": "准备生成",
+    "preview": "预览"
+  }
+}

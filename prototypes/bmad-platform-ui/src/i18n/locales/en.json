@@ -1,0 +1,140 @@
+{
+  "common": {
+    "projects": "Projects",
+    "profile": "Profile",
+    "settings": "Settings",
+    "search": "Search...",
+    "view": "View",
+    "loading": "Loading...",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "browse": "Browse Files",
+    "paste": "Paste from Clipboard",
+    "codeValidated": "Code Validated",
+    "typeScript": "TypeScript",
+    "tailwindCSS": "Tailwind CSS",
+    "ready": "Ready",
+    "active": "Active",
+    "pending": "Pending",
+    "highRisk": "High Risk",
+    "safe": "Safe",
+    "balanced": "Balanced"
+  },
+  "layout": {
+    "timeline": "Decision Time Machine",
+    "negotiation": "Smart Negotiation",
+    "imagetocode": "Image to Code"
+  },
+  "timeline": {
+    "title": "Smart Decision Time Machine",
+    "subtitle": "Track every decision and understand the evolution",
+    "timeline": "Timeline",
+    "snapshots": "Snapshots",
+    "compare": "Compare Snapshots",
+    "restore": "Restore Snapshot",
+    "event": "Event",
+    "time": "Time",
+    "actions": "Actions",
+    "eventTypes": {
+      "normal": "Normal",
+      "warning": "Warning",
+      "success": "Success",
+      "optimization": "Optimization"
+    },
+    "events": {
+      "requirementSubmitted": "Requirement Submitted",
+      "prdGenerated": "PRD Generated",
+      "techReviewWarning": "Tech Review Warning",
+      "negotiationStarted": "Negotiation Started",
+      "decisionMade": "Decision Made",
+      "codeGenerated": "Code Generated",
+      "testsPassed": "Tests Passed"
+    },
+    "eventDesc": {
+      "requirementSubmitted": "Product Manager submitted \"Cart Optimization\" requirement.",
+      "prdGenerated": "AI generated PRD v1.0 based on requirements.",
+      "techReviewWarning": "Dev Team flagged \"Real-time Sync\" as high risk.",
+      "negotiationStarted": "Negotiation session initiated for \"Real-time Sync\".",
+      "decisionMade": "Agreed on \"Event-driven Sync\" (Cost +20%).",
+      "codeGenerated": "Frontend and Backend code scaffolding complete.",
+      "testsPassed": "All 15 unit tests passed."
+    },
+    "projectName": "Ecommerce App Cart Optimization",
+    "before": "Before",
+    "after": "After",
+    "riskAnalysis": "Risk Analysis",
+    "outcome": "Outcome",
+    "riskContent": "High server load risk. Requires 300% QPS increase.",
+    "outcomeContent": "Optimized cost (+20% only). System stability secured.",
+    "syncTypeBefore": "Real-time Inventory Sync",
+    "latencyBefore": "< 500ms Latency",
+    "syncTypeAfter": "Event-driven Sync",
+    "latencyAfter": "~2s Latency (Acceptable)",
+    "selectNode": "Select a timeline node to view full snapshot details",
+    "viewSnapshot": "View PRD, Code, and Chat History at that specific moment"
+  },
+  "negotiation": {
+    "title": "Smart Requirement Negotiation",
+    "subtitle": "AI helps PM and Dev reach consensus efficiently",
+    "activeNegotiations": "Active Negotiations",
+    "newNegotiation": "New Negotiation",
+    "aiAnalysis": "AI Analysis",
+    "options": "Options",
+    "recommended": "Recommended",
+    "send": "Send",
+    "inputPlaceholder": "Type your message...",
+    "reject": "Reject",
+    "acceptProposal": "Accept Proposal",
+    "negotiationTitle": "Real-time Inventory Sync",
+    "startedBy": "Started by Alice (PM) • 2 hours ago",
+    "topics": {
+      "realtimeSync": "Real-time Inventory Sync",
+      "darkMode": "Dark Mode Support"
+    },
+    "topicDesc": {
+      "realtimeSync": "Dev raised performance concerns regarding high QPS requirements.",
+      "darkMode": "Design team requests more time for color palette definition."
+    },
+    "messages": {
+      "pm": "We need real-time inventory sync to prevent overselling during flash sales. This is critical for upcoming campaign.",
+      "dev": "Real-time sync will overload our current DB architecture. It requires a 300% capacity increase. Can we do a 5-minute delay instead?",
+      "aiIntro": "I've analyzed technical impact and business requirements. Here are 3 feasible options:"
+    },
+    "options": {
+      "realtime": "Real-time (Current)",
+      "delay5min": "5-min Delay",
+      "eventDriven": "Event-driven"
+    },
+    "costAnalysis": {
+      "plus300": "Cost +300%",
+      "plus0": "Cost +0%",
+      "plus20": "Cost +20%"
+    },
+    "userExp": {
+      "perfect": "User Exp: Perfect",
+      "good": "User Exp: Good"
+    },
+    "risk": {
+      "overselling": "Risk: Overselling"
+    }
+  },
+  "imagetocode": {
+    "title": "Image to Code",
+    "subtitle": "Upload UI designs and generate production-ready code",
+    "upload": "Upload Image",
+    "dragDrop": "Drag & drop UI design here, or click to browse",
+    "analysis": "Analysis",
+    "codePreview": "Code Preview",
+    "generate": "Generate Code",
+    "download": "Download",
+    "components": "Components",
+    "responsive": "Responsive Layout",
+    "fonts": "Custom Fonts",
+    "componentsDetected": "Identified 12 UI Components",
+    "layoutDetected": "Detected Responsive Layout (Grid)",
+    "fontWarning": "Custom Font \"Gilroy\" might need import",
+    "readyToGenerate": "Ready to Generate",
+    "preview": "Preview"
+  }
+}
